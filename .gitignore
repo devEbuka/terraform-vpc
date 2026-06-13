@@ -1,0 +1,16 @@
+# Local Terraform state (contains sensitive resource IDs and metadata)
+*.tfstate
+*.tfstate.backup
+
+# Terraform working directory (downloaded providers, large binary files)
+.terraform/
+
+# Crash logs
+crash.log
+
+# Override files
+override.tf
+override.tf.json
+
+# SSH keys (never push these)
+*.pem
